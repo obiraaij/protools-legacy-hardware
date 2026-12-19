@@ -1,0 +1,6 @@
+.DS_Store
+*.dylib
+shim_test
+# my own research notes and raw logs, not part of the published repo
+BEVINDINGEN.md
+evidence/
